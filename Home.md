@@ -1,0 +1,2 @@
+Welcome to the xp wiki!
+El proyecto de recuperacion es recuperar los bit dentro de las minerias que fueron documentados a nombres de personas por otras personas. El software que se requiere es para rastrear dentro de los blocks los nombres de las personas que fueron introducidos por hackers externos a ellos.
